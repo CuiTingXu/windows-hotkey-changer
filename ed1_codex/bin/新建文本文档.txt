@@ -1,0 +1,56 @@
+修改快捷键
+
+打开这个文件：
+[hotkey.ini]
+也就是交付目录里的：
+bin\hotkey.ini
+打开方式：
+右键 hotkey.ini
+选择“打开方式”
+选择“记事本”
+修改后按 Ctrl+S 保存
+关闭并重新打开 time_hotkey.exe，新快捷键才会生效
+
+当前默认内容大概是：
+
+[Hotkey]
+modifiers=CTRL+ALT
+key=F12
+hours=3
+self_elevate=true
+
+如果要改成 Ctrl+Shift+F9，就改成：
+modifiers=CTRL+SHIFT
+key=F9
+hours=3
+self_elevate=true
+
+支持的 modifiers：
+CTRL
+ALT
+SHIFT
+WIN
+
+可以组合，例如：
+modifiers=CTRL+ALT
+modifiers=CTRL+SHIFT
+modifiers=CTRL+ALT+SHIFT
+
+支持的 key：
+A-Z
+0-9
+F1-F24
+ENTER
+ESC
+SPACE
+LEFT
+RIGHT
+UP
+DOWN
+HOME
+END
+INSERT
+DELETE
+PAGEUP
+PAGEDOWN
+注意：修改 hotkey.ini 后，必须重启 time_hotkey.exe 才会生效。程序运行中不会自动重新读取配置。
